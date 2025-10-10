@@ -1,0 +1,87 @@
+*{
+box-sizing: border-box;
+font-family: 'Roboto', sans-serif;
+}
+
+.header{
+    background-color: #1f2937;
+}
+
+.sec-1{
+    margin-left:25%;
+    margin-right:25%;
+    box-sizing: content-box;
+    min-width: 700px;
+    max-width: 1200px;
+    flex-shrink: 2;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;   
+}
+
+
+.logo{
+    font-size: 24px;
+    color: #f9faf8;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    font-weight: 700;
+    
+}
+
+ul {
+list-style: none;
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 10px;
+font-size: 18px;
+color: #e5e7eb;
+}
+
+.hero{
+display: flex;
+margin-top: 40px;
+}
+
+.left-main{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 400px;
+    min-width: 400px
+}
+
+.hero-text{
+    font-size:48px;
+    color: #f9faf8;
+}
+
+.hero-subtext{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.sign-up-one {
+    background-color: #3882f5;
+    color: #f9faf8;
+    border-radius: 10px;
+    font-size: 18px;
+    width: 150px;
+    margin-bottom:20px ;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.image{
+    margin-left: 15%;
+    display: flex;
+    flex-basis: 500px;
+    background-color: grey;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-bottom: 20px;
+}
